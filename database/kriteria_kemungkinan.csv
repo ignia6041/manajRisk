@@ -1,0 +1,5 @@
+1,X ? 5%,Sangat jarang : < 2 kali dalam 1 tahun
+2,5% < X ? 10%,Jarang : 2 - 5 kali dalam 1 tahun
+3,10% < X ? 20%,Cukup sering : 6 - 9 kali dalam 1 tahun
+4,20% < X ? 50%,Sering : 10 - 12 kali dalam 1 tahun
+5,X > 50%,Sangat sering : > 12 kali dalam 1 tahun
